@@ -1,6 +1,12 @@
 import { Github, Play, ExternalLink } from 'lucide-react';
 import { useState } from 'react';
 import VideoModal from './VideoModal';
+import fileOrganizerImg from '../images/file organizer image.jpg';
+import clothingImg from '../images/clothing.jpeg';
+import automationChallengeImg from '../images/automation challenge.png';
+import zillowImg from '../images/zillow.png';
+import screenplayImg from '../images/screenplay.png';
+import pdfAutomationImg from '../images/pdf automation.png';
 
 interface Project {
   id: number;
@@ -23,7 +29,7 @@ export default function Projects() {
       technologies: ['UiPath Studio', 'File System Activities',],
       videoUrl: '1NUNOMKGSGzNqofdbDt0KpgI6opQtlIgs',
        githubUrl: 'https://github.com/Samz0001/FileOrganizerUipath',
-       image:"https://thumbs2.imgbox.com/66/56/LEi8QUQm_t.jpg"
+       image: fileOrganizerImg
     },
     {
       id: 2,
@@ -32,7 +38,7 @@ export default function Projects() {
       technologies: ['UiPath Studio', 'Data Scraping', 'FlowChart Activity'],
       videoUrl: '1_33tycAqrADWvq9KPBcCqTbRUtat_ZZ-',
       githubUrl: 'https://github.com/Samz0001/Clothing_Consultant',
-      image: "https://thumbs2.imgbox.com/38/17/4v6u4gEG_t.jpeg"
+      image: clothingImg
     },
     {
       id: 3,
@@ -41,7 +47,7 @@ export default function Projects() {
       technologies: ['UiPath Studio', 'Web Automation', 'Dynamic Selectors'],
       videoUrl: '16v74l7oSaryvwnj_dd2hkjYPF92LGWPE',
       githubUrl: 'https://github.com/Samz0001/Automation_Challenge_Bot3',
-      image:"https://thumbs2.imgbox.com/6e/45/84HXMAQ5_t.png"
+      image: automationChallengeImg
     },
     {
       id: 4,
@@ -50,7 +56,7 @@ export default function Projects() {
       technologies: ['UiPath Studio', 'Web Scraping', 'Dynamic Selectors', 'Excel Automation', 'Data Scraping'],
       videoUrl: '10-0s19UFiAiquby1PxWrQoTq9Y6Ww948',
       githubUrl: 'https://github.com/Samz0001/Robot4_ZillowCapturing',
-      image:"https://images2.imgbox.com/7f/9d/aWgpuQD3_o.png"
+      image: zillowImg
 
     },
     {
@@ -60,7 +66,7 @@ export default function Projects() {
       technologies: ['UiPath Studio', 'ScreenPlay Activity', 'UI Automation', 'Performance Testing'],
       videoUrl: '1jJPowoX8Vtkq9gaCg9NZYi3OQczbA8xD',
       githubUrl: 'https://github.com/Samz0001/ScreenPlayUIPath',
-      image:"https://images2.imgbox.com/78/8a/2DWBDWm7_o.png"
+      image: screenplayImg
     }
     ,
     {
@@ -70,7 +76,7 @@ export default function Projects() {
   technologies: ['UiPath Studio', 'PDF Activities', 'OCR (Tesseract/OmniPage)', 'Document Understanding', 'File I/O'],
   videoUrl: '1eKBS2vaSpfkzPSphKroAjNzAaCuJHcS7',
   githubUrl: 'https://github.com/Samz0001/PDFAutomation',
-  image:"https://thumbs2.imgbox.com/57/58/8ez8xCqC_t.png"
+  image: pdfAutomationImg
 }
 
   ];
